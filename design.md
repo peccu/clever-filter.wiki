@@ -1,0 +1,24 @@
+- UI
+  - top page
+  - login/registration
+  - my page
+    - id, password, configuration
+  - list feeds(add/delete/update)
+  - list articles(training)
+    - contents
+      - title
+      - source
+      - score
+    - action
+      - good
+      - bad
+      - detail
+  - recommendations
+    - list good articles
+    - read or save to reading list
+  - menu
+    - top->?
+    - logout
+    - training
+    - recommendations
+    - reading list
