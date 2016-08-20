@@ -1,10 +1,11 @@
 - UI
-  - top page
-  - login/registration
-  - my page
+  - top page /
+  - login /login
+  - registration /signup
+  - my page /mypage
     - id, password, configuration
-  - list feeds(add/delete/update)
-  - list articles(training)
+  - list feeds(add/delete/update) /feeds
+  - list articles(training) /articles
     - contents
       - title
       - source
@@ -13,7 +14,7 @@
       - good
       - bad
       - detail
-  - recommendations
+  - recommendations /recommends
     - list good articles
     - read or save to reading list
   - menu
